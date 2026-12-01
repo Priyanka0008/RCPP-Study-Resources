@@ -97,6 +97,21 @@ To run the project, configure your own Firebase project and add its `google-serv
 
 Make sure your Firebase Authentication, Database, Firestore, and Storage services are configured according to the application's requirements. Review Firebase security rules before using the application with real users.
 
+
+## 📱 Application Screenshots
+
+### Login & Sign Up
+![Login Screen](<screenshots/login page.png>)
+![Sign Up Screen](<screenshots/sign up page.png>)
+
+### Home & Navigation
+![Home Screen](<screenshots/home page.png>)
+![More Screen](<screenshots/more .png>)
+
+### Other Features
+![Upload Screen](<screenshots/upload page.png>)
+![About Us Screen](<screenshots/about us page.png>)
+
 ## 🎯 Project Objective
 
 The main objective of RCPP Study Resources is to make academic study materials easier for students to find and access through a simple Android application.
