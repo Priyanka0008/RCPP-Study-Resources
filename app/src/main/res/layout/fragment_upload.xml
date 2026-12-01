@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/fragment_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingHorizontal="10dp"
+    tools:context=".UploadActivity">
+
+    <!-- Label for Select Branch -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingTop="8dp"
+        android:text="Select Branch: "
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <!-- Radio Group for Select Branch -->
+    <RadioGroup
+        android:id="@+id/branchRadioGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <!-- Radio Buttons for Branches -->
+        <RadioButton
+            android:id="@+id/radioCo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CO" />
+
+        <RadioButton
+            android:id="@+id/radioEe"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="EE" />
+
+        <RadioButton
+            android:id="@+id/radioMe"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ME" />
+
+        <RadioButton
+            android:id="@+id/radioCe"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CE" />
+    </RadioGroup>
+
+    <!-- Label for Select Semester -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingTop="8dp"
+        android:text="Select Semester: "
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <!-- Radio Group for Select Semester -->
+    <RadioGroup
+        android:id="@+id/semesterRadioGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <!-- Radio Buttons for Semesters -->
+        <RadioButton
+            android:id="@+id/radio1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1" />
+
+        <RadioButton
+            android:id="@+id/radio2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2" />
+
+        <RadioButton
+            android:id="@+id/radio3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3" />
+
+        <RadioButton
+            android:id="@+id/radio4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="4" />
+
+        <RadioButton
+            android:id="@+id/radio5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="5" />
+
+        <RadioButton
+            android:id="@+id/radio6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="6" />
+    </RadioGroup>
+
+    <!-- Label for Select Subject -->
+    <TextView
+        android:id="@+id/lblSelectSubject"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingTop="8dp"
+        android:text="Select Subject: "
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+    <HorizontalScrollView
+        android:id="@+id/scrollViewSubjects"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_marginTop="8dp">
+
+        <RadioGroup
+            android:id="@+id/subjectRadioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp">
+
+            <!-- Radio Buttons for Subjects -->
+            <RadioButton
+                android:id="@+id/radioSubject1"
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Subject 1" />
+
+            <RadioButton
+                android:id="@+id/radioSubject2"
+                android:layout_width="wrap_content"
+                android:visibility="gone"
+                android:layout_height="wrap_content"
+                android:text="Subject 2" />
+
+            <RadioButton
+                android:id="@+id/radioSubject3"
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Subject 3" />
+
+            <RadioButton
+                android:id="@+id/radioSubject4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                android:text="Subject 4" />
+
+            <RadioButton
+                android:id="@+id/radioSubject5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                android:text="Subject 5" />
+
+            <RadioButton
+                android:id="@+id/radioSubject6"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                android:text="Subject 6" />
+
+            <RadioButton
+                android:id="@+id/radioSubject7"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                android:text="Subject 7" />
+
+        </RadioGroup>
+
+    </HorizontalScrollView>
+
+
+    <!-- Label for Select Type -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingTop="8dp"
+        android:text="Select Type: "
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+
+    <HorizontalScrollView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp">
+
+        <!-- Radio Group for Select Type -->
+        <RadioGroup
+            android:id="@+id/typeRadioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp">
+
+            <!-- Radio Buttons for Types -->
+            <RadioButton
+                android:id="@+id/radioSyllabus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SYLLABUS" />
+
+            <RadioButton
+                android:id="@+id/radioLabManual"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="LAB MANUAL" />
+
+            <RadioButton
+                android:id="@+id/radioNotes"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NOTES" />
+
+            <RadioButton
+                android:id="@+id/radioPreviousQuestionPaper"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PREVIOUS QUESTION PAPER" />
+
+            <RadioButton
+                android:id="@+id/radioVideoLectures"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="VIDEO LECTURE" />
+        </RadioGroup>
+    </HorizontalScrollView>
+
+    <!-- Button -->
+    <Button
+        android:id="@+id/selectFileButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="Select File" />
+</LinearLayout>
+
+
+
